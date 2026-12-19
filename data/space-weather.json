@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T17:37:37.673Z",
-  "kp": 0.67,
-  "sfi": 86,
-  "aIndex": 3,
+  "updated": "2026-12-19T21:13:12.980Z",
+  "kp": 2,
+  "sfi": 84,
+  "aIndex": 7,
   "xray": "quiet",
-  "xrayFlux": 9.93397080151226e-8,
+  "xrayFlux": 9.363436959120008e-8,
   "aurora": false,
   "hf": {
     "lowBands": "good",
