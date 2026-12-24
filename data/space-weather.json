@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-24T01:24:18.759Z",
-  "kp": 3.67,
+  "updated": "2026-12-24T08:47:05.509Z",
+  "kp": 5.67,
   "sfi": 88,
-  "aIndex": 22,
+  "aIndex": 67,
   "xray": "B-class",
-  "xrayFlux": 1.9580015475639811e-7,
-  "aurora": false,
+  "xrayFlux": 2.2765924256873404e-7,
+  "aurora": true,
   "hf": {
-    "lowBands": "good",
-    "midBands": "fair",
-    "highBands": "poor"
+    "lowBands": "poor",
+    "midBands": "poor",
+    "highBands": "unstable"
   }
 }
