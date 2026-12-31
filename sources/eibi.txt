@@ -10,50 +10,13 @@ Free to copy + distribute.
 Days, if in numbers: 1-Monday etc.
 For country, language and target-area codes refer to readme.txt on my website.
 
-Last update: Dec 05, 2026
+Last update: Dec 20, 2026
 
 kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 ================================================================================
 
-16.3          0000-2400       IND VTX1 Indian Navy             SAs         v
-16.4          0000-2400       NOR JXN Noviken Sub comms        NAO         no
-17            0000-2400       IND VTX2 Indian Navy             SAs         v
-18.1          0000-2400       RUS RDL Russian Navy         -CW RUS         xx
-18.2          0000-2400       IND VTX3 Indian Navy             SAs         v
-19.2          0000-2400       IND VTX4 Indian Navy             SAs         v
-19.58         0000-2400       G   GBZ Anthorn                  NAO         an
-20.5          0741-0747       BLR RJH69 Molodechno         -TS EEu         mo
-20.5          0441-0447       KGZ RJH66 Bishkek            -TS CAs         bk
-20.5          1041-1047       KGZ RJH66 Bishkek            -TS CAs         bk
-20.5          1131-1141       RUS RJH63 Krasnodar          -TS EEu         kd
-20.5          0941-0947       RUS RJH77 Arkhangelsk        -TS EEu         ak
-20.5          0841-0847       RUS RJH99 Nizhni Novgorod    -TS EEu         nn
-23            0735-0741       BLR RJH69 Molodechno         -TS EEu         mo
-23            0435-0441       KGZ RJH66 Bishkek            -TS CAs         bk
-23            1035-1041       KGZ RJH66 Bishkek            -TS CAs         bk
-23            1126-1131       RUS RJH63 Krasnodar          -TS EEu         kd
-23            0935-0941       RUS RJH77 Arkhangelsk        -TS EEu         ak
-23            0835-0841       RUS RJH99 Nizhni Novgorod    -TS EEu         nn
-25            0700-0725       BLR RJH69 Molodechno         -TS EEu         mo
-25            0400-0425       KGZ RJH66 Bishkek            -TS CAs         bk
-25            1000-1025       KGZ RJH66 Bishkek            -TS CAs         bk
-25            1100-1120       RUS RJH63 Krasnodar          -TS EEu         kd
-25            0900-0925       RUS RJH77 Arkhangelsk        -TS EEu         ak
-25            0800-0825       RUS RJH99 Nizhni Novgorod    -TS EEu         nn
-25.1          0725-0730       BLR RJH69 Molodechno         -TS EEu         mo
-25.1          0425-0430       KGZ RJH66 Bishkek            -TS CAs         bk
-25.1          1025-1030       KGZ RJH66 Bishkek            -TS CAs         bk
-25.1          1120-1123       RUS RJH63 Krasnodar          -TS EEu         kd
-25.1          0925-0930       RUS RJH77 Arkhangelsk        -TS EEu         ak
-25.1          0825-0830       RUS RJH99 Nizhni Novgorod    -TS EEu         nn
-25.5          0730-0735       BLR RJH69 Molodechno         -TS EEu         mo
-25.5          0430-0435       KGZ RJH66 Bishkek            -TS CAs         bk
-25.5          1030-1035       KGZ RJH66 Bishkek            -TS CAs         bk
-25.5          1123-1126       RUS RJH63 Krasnodar          -TS EEu         kd
-25.5          0930-0935       RUS RJH77 Arkhangelsk        -TS EEu         ak
-25.5          0830-0835       RUS RJH99 Nizhni Novgorod    -TS EEu         nn
-27.3          0000-2400       RUS RDL Russian Navy         -CW EEu         /BLR-mo
-37.5          0000-2400       ISL TFK US Navy Grindavik        NEu         g
+17.2          0730-0830 24Dec S   SAQ Grimeton             -CW Glo         gr
+17.2          1200-1500 23Dec S   SAQ Grimeton             -CW Glo         gr
 40            0000-2400       J   JJY (ID x15,x45)         -TS FE          o
 60            0000-2400       G   MSF Time from NPL        -TS Eu          an
 60            0000-2400       J   JJY (ID x15,x45)         -TS FE          h
@@ -101,7 +64,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 576           2300-2315       ALG R.Algiers Int.           E   NAf         b
 576           2315-2330       ALG R.Algiers Int.           S   NAf         b
 576           2330-0450       ALG R.Algiers Int.           A,F NAf         b
-576           0000-2400       IRN IRIB Voice of I.R.Iran   A   ME          mh
 594           0030-0900       IND AIR Akashvani Ext.Sce    BE  BGD         ko
 594           1000-1515       IND AIR Akashvani Ext.Sce    BE  BGD         ko
 594           1515-1530       IND AIR Akashvani Ext.Sce    HI  BGD         ko
@@ -117,7 +79,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 603           1600-1700       CHN China Radio Int.         VN  SEA         d
 603           2300-2400       CHN China Radio Int.         VN  SEA         d
 603           1200-1300 Mo-Sa ROU Radio Bukarest           D   ROU
-612           0420-1520       IRN IRIB Voice of I.R.Iran   A   ME          q
+612           0130-2120       IRN IRIB Voice of I.R.Iran   A   ME          q
 612           1700-1715 Fr-Su USA Trans World Radio        KZ  CAs         /KGZ
 612           1700-1730 Mo-Th USA Trans World Radio            CAs         /KGZ
 612           1715-1730 Fr-Su USA Trans World Radio        KG  CAs         /KGZ
@@ -141,8 +103,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 639           1900-1930 SaSu  G   BBC                      E   ME          /CYP
 639           0420-0520       IRN IRIB Voice of I.R.Iran   KU  ME          bb
 639           1320-1420       IRN IRIB Voice of I.R.Iran   KU  ME          bb
-639           1420-1620       IRN IRIB Voice of I.R.Iran   KU  ME          bb
-639           1820-1920       IRN IRIB Voice of I.R.Iran   TU  ME          bb
+639           1420-1720       IRN IRIB Voice of I.R.Iran   KU  ME          bb
+639           1720-1920       IRN IRIB Voice of I.R.Iran   TU  ME          bb
+639           1920-2020       IRN IRIB Voice of I.R.Iran   AR  Cau         bb
 684           0000-0100       CHN China National Radio 6   AM  TWN         pt
 684           0100-0200       CHN China National Radio 6   AM  TWN         pt
 684           0200-0500       CHN China National Radio 6   AM  TWN         pt
@@ -175,7 +138,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 702           1420-1650       IRN IRIB Voice of I.R.Iran   AZ  Cau         ki
 702           1720-1820       IRN IRIB Voice of I.R.Iran   TAL Cau         ki
 702           1820-1920       IRN IRIB Voice of I.R.Iran   TU  ME          ki
-702           1820-1920       IRN IRIB Voice of I.R.Iran   D   ME          ki
 702           1920-2020       IRN IRIB Voice of I.R.Iran   AR  Cau         ki
 720           0600-0630       G   BBC                      A   ME          /CYP
 720           0630-0700       G   BBC                      E   ME          /CYP
@@ -203,11 +165,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 765           2055-2300       CHN CNR5 Cross-Strait Radio  M   TWN         f
 765           2300-2400       CHN CNR5 Cross-Strait Radio  M   TWN         f
 765           0120-0220       IRN IRIB Voice of I.R.Iran   UR  SAs         c
-765           0220-1250       IRN IRIB Voice of I.R.Iran   A   ME          c
-765           1250-1420       IRN IRIB Voice of I.R.Iran   UR  SAs         c
-765           1420-1520       IRN IRIB Voice of I.R.Iran   HI  SAs         c
+765           0220-1520       IRN IRIB Voice of I.R.Iran   A   ME          c
 765           1520-1620       IRN IRIB Voice of I.R.Iran   UR  SAs         c
-765           1620-0120       IRN IRIB Voice of I.R.Iran   A   ME          c
+765           1620-0020       IRN IRIB Voice of I.R.Iran   A   ME          c
 783           1900-1930       ALG R.Algiers Int.           E   NAf         r
 783           1930-2000       ALG R.Algiers Int.           S   NAf         r
 783           2000-2200       ALG R.Algiers Int.           A   NAf         r
@@ -222,8 +182,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 801           0258-2100       ETH Amhara State Radio       AH  EAf         b
 837           0253-2000       ETH Radio Oromiya            OO  EAf         r
 864           2000-2300       CLA Iran International TV    FS  IRN         /ARM
-864           1630-1700       CLA Radio Iran Azad          FS  IRN         /ARM
-864           1700-2000       USA Radio Farda              FS  IRN         /ARM
+864           1630-1800       USA Radio Farda              FS  IRN         /ARM
 873           0355-0943       CHN China Huayi BC           M   TWN         f
 873           0943-1200       CHN China Huayi BC           M   TWN         f
 873           0130-0330       CLN Sri Lanka BC             TAM SAs         p
@@ -371,7 +330,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1098          0120-0220       IRN IRIB Voice of I.R.Iran   UR  SAs         zb
 1098          0220-0320       IRN IRIB Voice of I.R.Iran   PS  AFG         zb
 1098          0320-1520       IRN IRIB Voice of I.R.Iran   DR  AFG         zb
-1098          1650-1750       IRN IRIB Voice of I.R.Iran   PS  AFG         zb
+1098          1520-1620       IRN IRIB Voice of I.R.Iran   UR  SAs         zb
+1098          1620-1750       IRN IRIB Voice of I.R.Iran   PS  AFG         zb
 1098          1200-1300       TWN Radio Taiwan Int.        AM  SEA         k
 1098          1300-1400       TWN Radio Taiwan Int.        M   SEA         k
 1098          1400-1500       TWN Radio Taiwan Int.        M   SEA         k
@@ -386,8 +346,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1161          1930-2000       ALG R.Algiers Int.           S   NAf         s
 1161          2000-2200       ALG R.Algiers Int.           A   NAf         s
 1161          2200-2300       ALG R.Algiers Int.           F   NAf         s
-1161          0130-0420       IRN IRIB Voice of I.R.Iran   A   ME          q
-1161          1520-2020       IRN IRIB Voice of I.R.Iran   A   ME          q
 1170          0000-0350       KOR KBS Hanminjok            K   FE          k
 1170          0950-1000       KOR KBS Hanminjok            K   FE          k
 1170          1400-2400       KOR KBS Hanminjok            K   FE          k
@@ -457,6 +415,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1296          1600-1700       CHN China Radio Int.         VN  SEA         k
 1296          1630-1700       G   BBC                      FS  IRN         /TJK
 1296          1800-1830       G   BBC                      FS  IRN         /TJK
+1296          1730-2330       USA Radio Farda              FS  IRN         /TJK
 1314          1200-1300 Mo-Sa ROU Radio Bukarest           D   ROU
 1323          1100-1200       CHN China Radio Int.         R   FE          hu
 1323          1100-1200       CHN China Radio Int.         R   FE          sy
@@ -476,9 +435,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1323          1700-1800       CHN China Radio Int.         E   SAs         hu
 1323          2100-2300       CHN China Radio Int.         K   FE          hd
 1323          1900-2310       I   IRRS Milano              E   CEu         p
-1323          0050-0520       IRN IRIB Voice of I.R.Iran   AZ  ME          j
-1323          0520-0920       IRN IRIB Voice of I.R.Iran   AZ  ME          j
-1323          1420-1650       IRN IRIB Voice of I.R.Iran   AZ  ME          j
+1323          0120-0920       IRN IRIB Voice of I.R.Iran   AZ  ME          j
+1323          1420-1750       IRN IRIB Voice of I.R.Iran   AZ  ME          j
+1323          1820-2050       IRN IRIB Voice of I.R.Iran   AZ  ME          j
 1323          1200-1300 Mo-Sa ROU Radio Bukarest           D   ROU
 1323          1900-2000 Mo-Sa ROU Radio Neumarkt           D   ROU
 1341          1130-1200       CHN China Radio Int.         TAG SEA         gz
@@ -529,7 +488,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1395          1930-2000       G   BBC                      FS  IRN         /ARM
 1395          1420-1820       IRN IRIB Voice of I.R.Iran   TK  CAs         g
 1395          1800-1820       J   NHK Radio Japan          FS  IRN         /ARM
-1395          1500-1700       USA Radio Farda              FS  IRN         /ARM
 1413          0030-0100       G   BBC                      DR  AFG         /OMA-a
 1413          0100-0200       G   BBC                      E   SAs         /OMA-a
 1413          0200-0230       G   BBC                      E   SAs         /OMA-a
@@ -557,6 +515,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1422          1200-1300 Th    TWN Radio Taiwan Int.        IN  FE          m
 1422          1200-1300 We    TWN Radio Taiwan Int.        T   FE          m
 1422          1200-1300 Tu    TWN Radio Taiwan Int.        VN  FE          m
+1449          0930-1420 Sa-Th IRN IRIB Voice of I.R.Iran   TK  CAs         b
 1449          1420-1820       IRN IRIB Voice of I.R.Iran   TK  CAs         b
 1467          1330-1400 Su    IND Trans World Radio        KS  SAs         /KGZ
 1467          1330-1400 Mo-Sa IND Trans World Radio        UR  SAs         /KGZ
@@ -611,6 +570,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 1557          1500-1600       TWN Radio Taiwan Int.        M   FE          k
 1557          1600-1700       TWN Radio Taiwan Int.        M   FE          k
 1557          2300-2400       TWN Radio Taiwan Int.        VN  SEA         k
+1557          2200-2300       USA eBible Fellowship        M   FE          /TWN-k
 1566          1100-1230       CHN Chinese Jammer           M   FE          ya
 1566          1345-1600       CHN Chinese Jammer           M   FE          ya
 1566          1830-1900       CHN Chinese Jammer           M   FE          ya
@@ -1381,8 +1341,10 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 3955          0700-2000       D   Channel 292              D,E Eu          r
 3955          2200-0459       D   Channel 292              D,E Eu          r
 3955          1600-1700 Sa    F   Mystery for Joy          F   Eu          /D-r
+3955          2200-2300 25Dec G   Jazz AM                  E   Eu          w
 3955          2000-2100       KOR KBS World Radio          D   Eu          /G-w
 3955          2100-2200       KOR KBS World Radio          F   Eu          /G-w
+3955          2200-2300 26Dec SUI C.M.Obrecht              E   Eu          /D-r
 3959          1950-1800       KRE KCBS Pyongyang           K   KRE         k
 3965          0000-2400       DNK World Music Radio        E   Eu          hv
 3975          0800-1600 SaSu  D   Shortwave Radio Gold     D,E WEu         wa
@@ -1390,7 +1352,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 3975          1600-0100       D   Shortwave Radio Gold     D,E WEu         wa
 3985          0900-1200       CHN CNR 2 China Business R.  M   CHN         q
 3985          1200-1605       CHN CNR 2 China Business R.  M   CHN         q
-3985          0600-2400 Fr-Sa HOL Radio Delta Int.         NL  Eu          e
 3990          0350-0650       CHN PBS Gannan               TB  CHN         he
 3990          1020-1410       CHN PBS Gannan               TB  CHN         he
 3990          2215-0120       CHN PBS Gannan               TB  CHN         he
@@ -1403,6 +1364,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 3995          2200-2400       EQA HCJB Voice of Andes      D   CEu         /D-we
 4005          0000-2400       B   Rádio Casa AM            P   B           am
 4005          0000-2400       USA NSS US Navy              -TY NAm         a
+4010          0100-1700       KGZ Birinchi Radio           KG  CAs         b
 4108          1410-0600       RUS The Squeaky Wheel            RUS         rp
 4108          1545-0500       RUS The Squeaky Wheel            RUS         rp
 4108          1830-0430       RUS The Squeaky Wheel            RUS         rp
@@ -1809,13 +1771,13 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 5875          1530-1600       USA VoA Radio Ashna          DR  AFG         /KWT
 5875          1600-1630       USA VoA Radio Ashna          PS  AFG         /KWT
 5880          2100-2400       CHN CNR1 Jammer/Firedrake    M   FE 
+5880          1500-0400       CLA Iran International TV    FS  IRN         /BUL-s
 5880          2100-2400       USA Voice of America         M   FE          /TJK
-5890          1900-0400       CLA Iran International TV    FS  IRN         /BUL-s
+5890          1500-0400       CLA Iran International TV    FS  IRN         /BUL-s
 5895          0559-2305       NOR Radio Northern Star      NO  NEu         be
 5900          0000-2400       B   Rádio Casa AM            P   B           am
 5900          1930-2000       CAN Bible Voice              A   ME          /BUL-s
 5900          1200-1400       CHN CNR1 Jammer/Firedrake    M   FE 
-5900          1900-0400       CLA Iran International TV    FS  IRN         /BUL-s
 5900          0600-1700       HOL Radio Horizon            NL  Eu 
 5900          1700-1800 247   KOR New Korea Hope Bcing     K   KRE         /TWN
 5900          2000-2058       KOR Unification Media Group  K   KRE         /TWN-s
@@ -1827,7 +1789,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 5915          0630-1400       MYA Myanma Radio             BR  SEA         n
 5915          2315-0230       MYA Myanma Radio             BR  SEA         n
 5920          0700-2200       EQA HCJB Voice of Andes      D   CEu         /D-we
-5920          0130-0600       USA WTWW Lebanon, TN         E   NAm         L
+5920          0130-0800       USA WTWW Lebanon, TN         E   NAm         L
 5925          1000-1705       CHN CNR5 Cross-Strait Radio  M   TWN         B
 5925          2055-2300       CHN CNR5 Cross-Strait Radio  M   TWN         B
 5925          2300-2400       CHN CNR5 Cross-Strait Radio  M   TWN         B
@@ -1853,13 +1815,10 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 5955          1300-1400       CHN China Radio Int.         E   FE          b
 5955          1400-1500       CHN China Radio Int.         E   FE          b
 5955          1500-1600       CHN China Radio Int.         E   FE          b
-5955          0749-1106 Su    HOL SuperClan Radio          NL  HOL         ov
-5955          0749-1106 irr   HOL AM Soft Rock             E   HOL         ov
-5955          1600-1630 156   J   Shiokaze                 J   KRE         y
-5955          1600-1700 We    J   Shiokaze                 E   KRE         y
-5955          1600-1700 Su    J   Shiokaze                 J   KRE         y
-5955          1600-1700 Tu,Th J   Shiokaze                 K   KRE         y
-5955          1630-1700 156   J   Shiokaze                 K   KRE         y
+5955          0500-1200 Su    HOL SuperClan Radio          E   HOL         ov
+5955          0800-1200 Mo-Sa HOL AM Soft Rock             NL  HOL         ov
+5955          0800-1400 25Dec HOL SuperClan Radio          E   HOL         ov
+5955          0800-1400 26Dec HOL SuperClan Radio          E   HOL         ov
 5955          1500-1530       ROU Radio Romania Int.       I   SEu         t
 5955          1530-1600       ROU Radio Romania Int.       ARO SEE         t
 5955          1600-1630       ROU Radio Romania Int.       UK  UKR         t
@@ -1892,15 +1851,21 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 5970          0350-0650       CHN PBS Gannan               TB  CHN         he
 5970          1020-1410       CHN PBS Gannan               TB  CHN         he
 5970          2215-0100       CHN PBS Gannan               TB  CHN         he
+5970          1620-1720       IRN IRIB Voice of I.R.Iran   AR  Cau         s
+5970          1720-1820       IRN IRIB Voice of I.R.Iran   TJ  CAs         s
+5970          1820-1920       IRN IRIB Voice of I.R.Iran   AL  Eu          s
 5975          0600-0800 Th-Tu CHN China National Radio 8   K   CHN         B
 5975          0800-0900 Th-Tu CHN China National Radio 8   M   CHN         B
 5975          0900-1400       CHN China National Radio 8   K   CHN         B
 5975          1400-1505       CHN China National Radio 8   M   CHN         B
 5975          2200-2300       CHN China Radio Int.         M   SAf         b
+5975          0700-0730 irr   F   TDF DIGITAL              F   Eu          i
 5975          1330-1400       G   BBC                      PS  AFG         /OMA-a
 5975          1400-1500       G   BBC                      DR  AFG         /OMA-a
 5975          1500-1600       G   BBC                      PS  AFG         /OMA-a
 5980          1500-1600       CHN China Radio Int.         J   FE          x
+5980          0130-0200 irr   F   TDF DIGITAL              F   Eu          i
+5980          0700-1700       HOL Radio Delta Int.         NL  Eu          e
 5980.1        0000-2400       PRU RRI Cusco                S   PRU         ur
 5980          1700-2200       TUR Voice of Turkey          TU  Eu          e
 5985          2025-2400       CHN China National Radio 1   M   CHN         n
@@ -1928,6 +1893,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 5990          0855-1600       CHN PBS Qinghai              TB  CHN         xg
 5990          2250-0600       CHN PBS Qinghai              TB  CHN         xg
 5990          1000-1600 irr   D   Various Stations         D   Eu          n
+5990          1730-1800 irr   F   TDF DIGITAL              F   Eu          i
 5995          2055-2400       CHN CNR 2 China Business R.  M   CHN         n
 5995          0550-0800       MLI Radio Mali               BM  WAf         k
 5995          0630-0645       MLI Radio Mali               F   WAf         k
@@ -1939,6 +1905,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6000          2055-2400       CHN CNR 2 China Business R.  M   CHN         x
 6000          0000-0100 Tu-Fr CUB Radio Habana Cuba        S   ENA         q
 6000          0200-0230       CUB Radio Habana Cuba        CR  ENA         q
+6000          0100-0130       CUB Radio Habana Cuba        CR  ENA         q
 6000          0230-0330       CUB Radio Habana Cuba        E   ENA         q
 6000          0330-0400       CUB Radio Habana Cuba        CR  ENA         q
 6000          1100-1300       CUB Radio Habana Cuba        S   CNA         q
@@ -2006,7 +1973,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6040          2000-2030 Su    USA Follow the Bible Min.    F   WAf         /G-w
 6045          1600-1630       CLA Furusato no Kaze         J   KRE         /TWN-s
 6045          1000-1400 irr   D   Various Stations         D   Eu          n
-6045          1405-1435       J   Shiokaze                 J   KRE         y
 6050          1200-1300       CHN China Radio Int.         MO  Sib         h
 6050          1300-1400       CHN China Radio Int.         R   Sib         h
 6050          0300-0600       CHN Xizang RTV               M   CHN         t
@@ -2065,7 +2031,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6070          0900-1300       KRE Voice of Korea           J   J           k
 6075          0800-0900       ALS KNLS New Life Station    E   FE          ap
 6075          1400-1700       CHN China National Radio 1   M   FE          qq
-6075          2200-2400       CHN China National Radio 1   M   FE          b
+6075          2200-0030       CHN China National Radio 1   M   FE          b
 6075          0000-0600       CHN China National Radio 11  TB  CHN         xg
 6075          0600-0700 Th-Tu CHN China National Radio 11  TB  CHN         xg
 6075          0700-0800 Th-Tu CHN China National Radio 11  M   CHN         xg
@@ -2086,6 +2052,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6080          2150-0230       CHN PBS Hulun Buir           MO  CHN         ha
 6080          1800-2100 24Dec D   NDR Gruß an Bord         D   Eu          /UZB
 6085          0800-1800       E   Radio Mi Amigo               CEu         /D-k
+6085          1300-1330 156   J   Shiokaze                 J   KRE         y
+6085          1300-1400 We    J   Shiokaze                 E   KRE         y
+6085          1300-1400 Su    J   Shiokaze                 J   KRE         y
+6085          1300-1400 Tu,Th J   Shiokaze                 K   KRE         y
+6085          1330-1400 156   J   Shiokaze                 K   KRE         y
 6085          0115-0145 Tu,Th USA Voice of America         E   FE          /PHL-t
 6090          1600-1700       CHN China Radio Int.         HK  EAf         x
 6090          1700-1800       CHN China Radio Int.         E   SEA         k
@@ -2100,9 +2071,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6090          0500-0600       ROU Radio Romania Int.       RO  SEu         g
 6090          0630-0700 Tu,Th USA Voice of America         E   SEA         /THA-u
 6095          1500-1600       CHN China Radio Int.         E   NAf         ka
+6095          0900-1100 2Jan  D   Radio SE-TA2             D   Eu          n
 6095          1100-1300 31Dec D   SM Radio Dessau          D   Eu          n
 6095          1200-1300 2.Su  D   SM Radio Dessau          D   Eu          n
-6095          0900-1000 1.Su  D   Welle 370                D   Eu          n
+6095          0900-1000 1.Su  D   welle370                 D   Eu          n
+6095          1300-1400 22Dec D   welle370                 D   Eu          n
+6095          0000-2400       FIN Radio Ambience           FI  NEu         lp
 6095          1100-1200       KOR KBS World Radio          M   CHN         k
 6095          1200-1300       KOR KBS World Radio          M   CHN         k
 6100          0000-0100       CHN China Radio Int.         P   SAm         b
@@ -2122,7 +2096,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6100          1700-1730 SaSu  SWZ Trans World Radio        YAO MOZ
 6105          1000-1230       CHN China National Radio 1   M   CHN         qq
 6105          1300-1400       CHN China National Radio 1   M   CHN         qq
-6105          2200-2400       CHN China National Radio 1   M   CHN         qq
+6105          2200-0030       CHN China National Radio 1   M   CHN         qq
 6105          1500-1600       CHN China Radio Int.         R   EEu         s
 6105          0900-1000       TWN Radio Taiwan Int.        HK  FE          k
 6105          1000-1100       TWN Radio Taiwan Int.        M   FE          k
@@ -2141,6 +2115,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6110          0310-2101       ETH Fana Broadcasting Corp.  AH  EAf         j
 6110          1900-2000       ROU Radio Romania DIGITAL    D   WEu         t
 6115          2030-2230       CHN China Radio Int.         F   SEu         b
+6115          0900-1100 3Jan  D   Radio SE-TA2             D   Eu          ge
 6115          1000-1200 SaSu  D   Radio SE-TA2             D   Eu          ge
 6115          1630-1700 Mo-Fr G   BBC                      K   FE          /UZB
 6115          1730-1800 Mo-Fr G   BBC                      K   FE          /UZB
@@ -2152,6 +2127,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6120          2310-0300       CHN Xinjiang RTV             UI  CHN         uc
 6120          0600-0700       F   Radio France Int.        HA  WEu         i
 6120          0000-2400 SaSu  FIN Radio Blacksmith Knoll   FI  NEu         pk
+6120          0000-2400 24Dec FIN Radio Blacksmith Knoll   FI  NEu         pk
+6120          0000-2400 25Dec FIN Radio Blacksmith Knoll   FI  NEu         pk
 6120          1830-2200       TUR Voice of Turkey          TU  ME          e
 6125          1000-1805       CHN China National Radio 1   M   CHN         b
 6125          1000-1805       CHN China National Radio 1   M   CHN         s
@@ -2170,7 +2147,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6135          1500-1600       CHN China Radio Int.         E   SEA         x
 6135          2100-2200       CHN China Radio Int.         HR  Eu          b
 6135          0529-0600       G   BBC                      HA  WAf         /ASC
-6135          1950-2050       J   Shiokaze                 J   KRE         y
+6135          1405-1435       J   Shiokaze                 J   KRE         y
 6140          1500-2200       BEL Radio Onda               F   Eu          /LUX-j
 6140          1700-1800       CHN China Radio Int.         E   SAs         ka
 6140          2200-2300       CHN China Radio Int.         M   SEA         k
@@ -2188,11 +2165,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6145          0600-0900 We-Mo CHN PBS Qinghai              M   CHN         xg
 6145          0900-1600       CHN PBS Qinghai              M   CHN         xg
 6145          2200-0600       CHN PBS Qinghai              M   CHN         xg
-6145          1300-1330 156   J   Shiokaze                 J   KRE         y
-6145          1300-1400 We    J   Shiokaze                 E   KRE         y
-6145          1300-1400 Su    J   Shiokaze                 J   KRE         y
-6145          1300-1400 Tu,Th J   Shiokaze                 K   KRE         y
-6145          1330-1400 156   J   Shiokaze                 K   KRE         y
+6145          1900-2100       CLA Radio Payam              FS  IRN         /G-w
 6145          0500-0600       ROU Radio Romania Int.       RO  SEu         g
 6145          1400-1500       TWN Radio Taiwan Int.        M   CHN         k
 6145          1500-1600       TWN Radio Taiwan Int.        M   CHN         k
@@ -2204,6 +2177,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6150          0700-1500       D   Europa24                 D   Eu          dt
 6150          1100-1200       TWN Radio Taiwan Int.        M   FE          k
 6150          1200-1300       TWN Radio Taiwan Int.        AM  FE          k
+6150          1300-1400       USA eBible Fellowship        M   FE          /TWN-k
 6155          2000-2100       CHN China Radio Int.         R   EEu         b
 6155          1630-1700       CLA Nippon no Kaze           K   KRE         /TWN-s
 6155          2200-2230       CVA Radio Vaticana           M   FE 
@@ -2229,14 +2203,10 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6165          1600-1700       CHN China Radio Int.         TU  ME          u
 6165          1700-1800       CHN China Radio Int.         E   IRN         b
 6165          0430-0450       J   NHK Radio Japan          R   Eu          /D-n
-6165          1600-1630 156   J   Shiokaze                 J   KRE         y
-6165          1600-1700 We    J   Shiokaze                 E   KRE         y
-6165          1600-1700 Su    J   Shiokaze                 J   KRE         y
-6165          1600-1700 Tu,Th J   Shiokaze                 K   KRE         y
-6165          1630-1700 156   J   Shiokaze                 K   KRE         y
 6170          0000-1900 1.Sa  FIN Scandinavian Weekend R.  FI  Eu          v
 6170          1900-2200 1.Sa  FIN Scandinavian Weekend R.  FI  Eu          v
 6170          2200-2400 1.Fr  FIN Scandinavian Weekend R.  FI  Eu          v
+6170          1950-2050       J   Shiokaze                 J   KRE         y
 6170          1000-1100       KRE Voice of Korea           E   LAm         u
 6170          1100-1200       KRE Voice of Korea           F   LAm         u
 6170          1200-1250       KRE Voice of Korea KCBS      K   LAm         u
@@ -2277,7 +2247,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6185          0943-1200       CHN China Huayi BC           M   TWN         f
 6185          2300-2400       CHN China Radio Int.         MO  MNG         x
 6185          0000-2400       HOL Radio Piepzender         NL  Eu          zw
-6185          1950-2050       J   Shiokaze                 J   KRE         y
 6185          1000-1100       KRE Voice of Korea           E   SEA         u
 6185          1100-1200       KRE Voice of Korea           F   SEA         u
 6185          1200-1250       KRE Voice of Korea KCBS      K   SEA         u
@@ -2297,8 +2266,23 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6190          1300-1320       J   NHK Radio Japan          K   FE          y
 6190          1320-1340       J   NHK Radio Japan          M   FE          y
 6190          1340-1350       J   NHK Radio Japan          K   FE          y
+6195          0900-1400 26Dec D   Radio SE-TA2 DIGITAL     D   Eu          wh
+6195          0900-1400 2Jan  D   Radio SE-TA2 DIGITAL     D   Eu          wh
+6195          0900-1400 4Jan  D   Radio SE-TA2 DIGITAL     D   Eu          wh
+6195          0900-1400 13Feb D   Radio SE-TA2 DIGITAL     D   Eu          wh
+6195          0900-1400 4Mar  D   Radio SE-TA2 DIGITAL     D   Eu          wh
+6195          0900-1400 27Dec D   Skybird R.Int.DIGITAL    D   Eu          wh
+6195          0900-1400 5Jan  D   Skybird R.Int.DIGITAL    D   Eu          wh
+6195          0900-1400 29Dec D   welle370 DIGITAL         D   Eu          wh
+6195          0900-1400 3Jan  D   welle370 DIGITAL         D   Eu          wh
+6195          0900-1400 6Jan  D   welle370 DIGITAL         D   Eu          wh
+6195          0900-1400 9Jan  D   welle370 DIGITAL         D   Eu          wh
+6195          1900-1930 25Dec F   Mystery for Joy          E   Eu          /ARM
 6195          0230-0300       G   BBC                      DR  AFG         /OMA-a
 6195          1630-1700       G   BBC                      FS  IRN         /OMA-a
+6195          1930-2030 25Dec HOL The Mighty KBC           E   Eu          /ARM
+6195          0900-1400 7Jan  SUI C.M.Obrecht DIGITAL      E   Eu          /D-wh
+6195          0900-1400 10Jan SUI C.M.Obrecht DIGITAL      E   Eu          /D-wh
 6195          0500-0600       TCD Radio Ndarason Int.      KNU WAf         /G-w
 6195          2100-2400       USA Radio Farda              FS  IRN         /UAE
 6195          1530-1600       USA VoA Radio Ashna          DR  AFG         /UAE
@@ -2525,20 +2509,20 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6850          2200-2300       TWN Sound of Hope            M   FE 
 6850          2300-2400       TWN Sound of Hope            M   FE 
 6850          0000-2400 irr   USA Various pirates          E   NAm         xx
-6865          0000-0100       TWN Sound of Hope            M   FE 
-6865          0100-0200       TWN Sound of Hope            M   FE 
-6865          0200-1200       TWN Sound of Hope            M   FE 
-6865          1200-1300       TWN Sound of Hope            M   FE 
-6865          1300-1400       TWN Sound of Hope            M   FE 
-6865          1400-1500       TWN Sound of Hope            M   FE 
-6865          1500-1600       TWN Sound of Hope            CA  FE 
-6865          1600-1700       TWN Sound of Hope            M   FE 
-6865          1700-2000       TWN Sound of Hope            M   FE 
-6865          2000-2100       TWN Sound of Hope            M   FE 
-6865          2100-2130       TWN Sound of Hope            M   FE 
-6865          2130-2200       TWN Sound of Hope            M   FE 
-6865          2200-2300       TWN Sound of Hope            M   FE 
-6865          2300-2400       TWN Sound of Hope            M   FE 
+6865.1        0000-0100       TWN Sound of Hope            M   FE 
+6865.1        0100-0200       TWN Sound of Hope            M   FE 
+6865.1        0200-1200       TWN Sound of Hope            M   FE 
+6865.1        1200-1300       TWN Sound of Hope            M   FE 
+6865.1        1300-1400       TWN Sound of Hope            M   FE 
+6865.1        1400-1500       TWN Sound of Hope            M   FE 
+6865.1        1500-1600       TWN Sound of Hope            CA  FE 
+6865.1        1600-1700       TWN Sound of Hope            M   FE 
+6865.1        1700-2000       TWN Sound of Hope            M   FE 
+6865.1        2000-2100       TWN Sound of Hope            M   FE 
+6865.1        2100-2130       TWN Sound of Hope            M   FE 
+6865.1        2130-2200       TWN Sound of Hope            M   FE 
+6865.1        2200-2300       TWN Sound of Hope            M   FE 
+6865.1        2300-2400       TWN Sound of Hope            M   FE 
 6870          0000-2400 irr   USA Various pirates          E   NAm         xx
 6880          0000-2400 irr   USA Various pirates          E   NAm         xx
 6900          0000-2400       CHN CNR1 Jammer/Firedrake    M   FE 
@@ -2581,20 +2565,20 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 6960          0000-2400 irr   USA Various pirates          E   NAm         xx
 6965          0000-2400 irr   USA Various pirates          E   NAm         xx
 6970          0000-2400       RUS FGKT Music and Numbers   R   EEu         nf
-6970.1        0000-0100       TWN Sound of Hope            M   FE 
-6970.1        0100-0200       TWN Sound of Hope            M   FE 
-6970.1        0200-1200       TWN Sound of Hope            M   FE 
-6970.1        1200-1300       TWN Sound of Hope            M   FE 
-6970.1        1300-1400       TWN Sound of Hope            M   FE 
-6970.1        1400-1500       TWN Sound of Hope            M   FE 
-6970.1        1500-1600       TWN Sound of Hope            M   FE 
-6970.1        1600-1700       TWN Sound of Hope            M   FE 
-6970.1        1700-2000       TWN Sound of Hope            M   FE 
-6970.1        2000-2100       TWN Sound of Hope            M   FE 
-6970.1        2100-2130       TWN Sound of Hope            M   FE 
-6970.1        2130-2200       TWN Sound of Hope            M   FE 
-6970.1        2200-2300       TWN Sound of Hope            M   FE 
-6970.1        2300-2400       TWN Sound of Hope            M   FE 
+6970          0000-0100       TWN Sound of Hope            M   FE 
+6970          0100-0200       TWN Sound of Hope            M   FE 
+6970          0200-1200       TWN Sound of Hope            M   FE 
+6970          1200-1300       TWN Sound of Hope            M   FE 
+6970          1300-1400       TWN Sound of Hope            M   FE 
+6970          1400-1500       TWN Sound of Hope            M   FE 
+6970          1500-1600       TWN Sound of Hope            M   FE 
+6970          1600-1700       TWN Sound of Hope            M   FE 
+6970          1700-2000       TWN Sound of Hope            M   FE 
+6970          2000-2100       TWN Sound of Hope            M   FE 
+6970          2100-2130       TWN Sound of Hope            M   FE 
+6970          2130-2200       TWN Sound of Hope            M   FE 
+6970          2200-2300       TWN Sound of Hope            M   FE 
+6970          2300-2400       TWN Sound of Hope            M   FE 
 6970          0000-2400 irr   USA Various pirates          E   NAm         xx
 6975          0000-2400 irr   USA Various pirates          E   NAm         xx
 6980          0000-2400 irr   USA Various pirates          E   NAm         xx
@@ -2708,6 +2692,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7225          2330-0130       CHN Sichuan Ethnic Radio     KHA CHN         c
 7225          1830-1930 Tu,Th D   Music 4 Joy DIGITAL          ME          n
 7225          0000-2400       HOL SunDance Radio           NL  Eu          n
+7225          1705-1805       J   Shiokaze                 J   KRE         y
 7230          0600-0900 We-Mo CHN China National Radio 1   M   CHN         x
 7230          0900-1805       CHN China National Radio 1   M   CHN         x
 7230          2023-0600       CHN China National Radio 1   M   CHN         x
@@ -2764,6 +2749,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7260          0300-0800       CHN Xinjiang RTV             M   CHN         uc
 7260          0800-1100 We-Mo CHN Xinjiang RTV             M   CHN         uc
 7260          1100-1200       CHN Xinjiang RTV             M   CHN         uc
+7260          1405-1435       J   Shiokaze                 J   KRE         y
 7260          2000-0658       VUT Radio Vanuatu            BSL VUT
 7265          1300-1400       CHN China Radio Int.         HI  SAs         u
 7265          1400-1500       CHN China Radio Int.         SI  CLN         ka
@@ -2813,6 +2799,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7285          2000-2100       CHN China Radio Int.         E   Eu          x
 7285          2100-2200       CHN China Radio Int.         E   Eu          x
 7285          0600-0629       G   BBC                      F   NAf         w
+7285          1600-1630 156   J   Shiokaze                 J   KRE         y
+7285          1600-1700 We    J   Shiokaze                 E   KRE         y
+7285          1600-1700 Su    J   Shiokaze                 J   KRE         y
+7285          1600-1700 Tu,Th J   Shiokaze                 K   KRE         y
+7285          1630-1700 156   J   Shiokaze                 K   KRE         y
 7285          1651-1758 Su-Fr NZL RNZ Pacific DIGITAL      E   Oc          r
 7285          0400-0500       TUR Voice of Turkey          E   ME          e
 7285          1030-1130       VTN Voice of Vietnam         LAO SEA         s
@@ -2850,7 +2841,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7300          1600-1800       CHN China Radio Int.         A   NAf         ka
 7300          2300-2400       CHN China Radio Int.         M   Eu          u
 7300          1500-1600       CHN CNR1 Jammer/Firedrake    M   CHN         a
-7300          2200-2230       CVA Radio Vaticana           M   FE 
 7300          2315-2350       CVA Radio Vaticana           VN  SEA
 7300          0200-0300       ROU Radio Romania Int.       RO  ENA         t
 7300          0230-0300       S   IBRA Radio               DR  AFG         /UAE
@@ -2865,6 +2855,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7305          0130-0200       CVA Radio Vaticana           S   Car
 7305          0529-0600       G   BBC                      HA  WAf         /ASC
 7305          0600-0629       G   BBC                      F   WAf         /ASC
+7305          1300-1330 156   J   Shiokaze                 J   KRE         y
+7305          1300-1400 We    J   Shiokaze                 E   KRE         y
+7305          1300-1400 Su    J   Shiokaze                 J   KRE         y
+7305          1300-1400 Tu,Th J   Shiokaze                 K   KRE         y
+7305          1330-1400 156   J   Shiokaze                 K   KRE         y
 7310          0000-2400       CHN CNR1 Jammer/Firedrake    M   CHN
 7310          1200-1400       CHN Xinjiang RTV             M   CHN         uc
 7310          1400-1800       CHN Xinjiang RTV             M   CHN         uc
@@ -2932,14 +2927,14 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7340          0350-0800       CHN Xinjiang RTV             KZ  CHN         uc
 7340          0800-1100 We-Mo CHN Xinjiang RTV             KZ  CHN         uc
 7340          1100-1155       CHN Xinjiang RTV             KZ  CHN         uc
+7340          1600-1630 156   J   Shiokaze                 J   KRE         y
+7340          1600-1700 We    J   Shiokaze                 E   KRE         y
+7340          1600-1700 Su    J   Shiokaze                 J   KRE         y
+7340          1600-1700 Tu,Th J   Shiokaze                 K   KRE         y
+7340          1630-1700 156   J   Shiokaze                 K   KRE         y
 7345          2030-2130       CHN China Radio Int.         I   SEu         ka
 7345          1100-1805       CHN CNR 7 Greater Bay Area   CA  CHN         h
 7345          2055-2400       CHN CNR 7 Greater Bay Area   CA  CHN         h
-7345          1300-1330 156   J   Shiokaze                 J   KRE         y
-7345          1300-1400 We    J   Shiokaze                 E   KRE         y
-7345          1300-1400 Su    J   Shiokaze                 J   KRE         y
-7345          1300-1400 Tu,Th J   Shiokaze                 K   KRE         y
-7345          1330-1400 156   J   Shiokaze                 K   KRE         y
 7345          1030-1130       MYA Thazin Radio             KOK SEA         p
 7345          1130-1230       MYA Thazin Radio             KYH SEA         p
 7345          1230-1330       MYA Thazin Radio             SHA SEA         p
@@ -2956,6 +2951,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7355          1400-1500       CHN China Radio Int.         J   FE          x
 7355          1400-1500       CHN China Radio Int.         MO  Sib         h
 7355          1500-1600       CHN China Radio Int.         R   Sib         h
+7355          0000-2400       HOL SunDance Radio           NL  Eu          n
 7355          0000-1400       USA Radio Marti              S   CUB         g
 7360          2155-2300       CHN China National Radio 11  M   CHN         as
 7360          2300-2400       CHN China National Radio 11  TB  CHN         as
@@ -2973,6 +2969,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7360          1740-1800       CVA Radio Vaticana           UK  UKR
 7360          2100-2200       F   Radio France Int.        F   WAf         i
 7360          0100-0130 Mo-Fr USA Voice of America         TB  FE          /TJK
+7365          0300-0400 1Jan  CAN Pop Shop Radio           E   NAm         /G-w
+7365          0300-0400 2Jan  CAN Pop Shop Radio DIGITAL   E   NAm         /G-w
 7365          1000-1805       CHN China National Radio 1   M   CHN         s
 7370          0800-0900       ALS KNLS New Life Station    M   FE          ap
 7370          0900-1000       ALS KNLS New Life Station    M   FE          ap
@@ -2984,7 +2982,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7375          0200-0300       CHN China Radio Int.         R   CAs         ka
 7375          1030-1200       CHN CNR 2 China Business R.  M   CHN         B
 7375          1200-1605       CHN CNR 2 China Business R.  M   CHN         B
-7375          1705-1805       J   Shiokaze                 J   KRE         y
 7375          2100-2130       ROU Radio Romania Int.       F   SEu         g
 7375          2130-2200       ROU Radio Romania Int.       E   WEu         g
 7375          1900-2000       USA Adventist World Radio    K   FE          /GUM-a
@@ -3005,7 +3002,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7385          1600-1700       CHN Xizang RTV               E   CHN         t
 7385          1700-1805       CHN Xizang RTV               TB  CHN         t
 7385          2050-0200       CHN Xizang RTV               TB  CHN         t
-7385          1405-1435       J   Shiokaze                 J   KRE         y
 7390          1000-1100       CHN China Radio Int.         R   Sib         h
 7390          1100-1200       CHN China Radio Int.         MO  Sib         h
 7390          1200-1300       CHN China Radio Int.         M   FE          b
@@ -3041,6 +3037,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7396.8        2000-2005       THA HSW64 Bangkok Meteo Fax      SEA         u
 7396.8        2300-2340       THA HSW64 Bangkok Meteo Fax      SEA         u
 7400          0000-2400       FIN Roll FM                  FI  NEu         hv
+7400          0852-1335 20Dec HOL Free Radio Sce Holland   E   Eu          xx
 7400          0000-2400       HOL Radio Europa             NL  Eu          kl
 7400          0000-2400       HOL Radio Piepzender         NL  Eu          zw
 7405          0000-2400       HOL Radio Piepzender         NL  Eu          zw
@@ -3070,7 +3067,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7415          2000-2100       CHN China Radio Int.         E   Eu          ka
 7415          2100-2200       CHN China Radio Int.         E   Eu          ka
 7415          2300-2400       CHN China Radio Int.         R   Sib         h
-7420          0000-2400       HOL SunDance Radio           NL  Eu          n
 7420          1600-1700       CHN China Radio Int.         E   WAf         u
 7420          1700-1800       CHN China Radio Int.         EO  Eu          x
 7420          1700-1800       CHN China Radio Int.         E   SEA         k
@@ -3083,8 +3079,13 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7425          1100-1300       CHN CNR 2 China Business R.  M   CHN         x
 7425          1300-1605       CHN CNR 2 China Business R.  M   CHN         x
 7425          1900-2000 Sa    F   Mystery for Joy          E   WEu         /ARM
-7425          2000-2100 Sa    HOL The Mighty KBC           E   WEu         /ARM
+7425          2100-2200 Sa    F   Mystery for Joy          E   WEu         /ARM
+7425          2100-2200 25Dec F   Radio 60!                E   Eu          /ARM
 7425          1800-1830       G   BBC                      F   NAf         w
+7425          1830-1930 Sa    HOL The Mighty KBC           E   WEu         /ARM
+7425          2000-2300 26Dec HOL The Mighty KBC           E   WEu         /ARM
+7425          1950-2050       J   Shiokaze                 J   KRE         y
+7425          2200-2230 25Dec USA WRMI/Wavescan            E   Eu          /ARM
 7430          0900-1000       CHN China Radio Int.         M   FE          j
 7430          2200-2300       CHN China Radio Int.         J   FE          j
 7430          2300-2400       CHN China Radio Int.         KH  SEA         n
@@ -3117,6 +3118,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7445          2100-2130       CHN China Radio Int.         SR  Eu          k
 7445          2130-2200       CHN China Radio Int.         HU  Eu          u
 7445          0230-0300       G   BBC                      DR  AFG         /OMA-a
+7445          0000-2400       HOL SunDance Radio           NL  Eu          n
 7450          0900-1000 We-Mo CHN Xizang RTV               M   CHN         t
 7450          1000-1800       CHN Xizang RTV               M   CHN         t
 7450          2000-2100 We-Mo CHN Xizang RTV               M   CHN         t
@@ -3160,11 +3162,14 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7510          1330-1630       USA Radio Azadi              PS  AFG         /THA-u
 7510          1630-1700       USA Radio Farda              FS  IRN         /KWT
 7510          1900-2000       USA Trans World Radio        K   FE          /TJK
+7515          1530-1600       CLA Voice of Martyrs         K   KRE         /UZB
 7520          1200-1300       ALS KNLS New Life Station    E   FE          ap
 7520          1600-1700       CHN CNR1 Jammer/Firedrake    M   FE 
+7520          0000-0115 26Dec F   Mystery for Joy          E   NAm         /ARM
+7520          2330-2400 25Dec F   Mystery for Joy          E   NAm         /ARM
 7520          1600-1700       USA Voice of America         TB  FE          /PHL-t
-7530          1530-1600       CLA Voice of Martyrs         K   KRE         /UZB
-7530          1930-2000       CLA Voice of Martyrs         K   KRE         /UZB
+7530          1300-1330       CLA Voice of Martyrs         K   KRE         /UZB
+7530          1330-1400       CLA Voice of Martyrs         K   KRE         /UZB
 7530          2100-2130       CLA Voice of Martyrs         K   FE          /UZB
 7530          0115-0145 Tu,Th USA Voice of America         E   FE          /PHL-t
 7530          0600-0630 Tu,Th USA Voice of America         E   FE          /PHL-t
@@ -3177,9 +3182,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7535          1915-2045       AUS VMW Wiluna Met Fax           Oc          w
 7535          2215-2400       AUS VMW Wiluna Met Fax           Oc          w
 7535          2000-0100       CHL RCW Compañía Worldwide   S   CHL         gc
+7540          1930-2000       CLA Voice of Martyrs         K   KRE         /UZB
 7540          1500-1530 Mo-Fr USA Trans World Radio        K   FE          /UZB
 7540          1530-1700       USA Trans World Radio        K   FE          /UZB
 7540          1900-2000       USA Trans World Radio        K   FE          /UZB
+7550          1500-2400 SaSu  B   Rádio Ameixinha, SP      P   B           mp
 7565          1530-0300       USA Voice of America         FS  IRN         /TJK
 7570          1300-1400       KRE Voice of Korea           E   Eu          u
 7570          1400-1500       KRE Voice of Korea           F   Eu          u
@@ -3196,8 +3203,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7572          0835-0850 Mo-Fr E   Ejercito del Aire        S   E           to
 7580          0000-0100       CHN CNR1 Jammer/Firedrake    M   FE 
 7580          2100-2400       CHN CNR1 Jammer/Firedrake    M   FE 
-7580          0700-0900       KRE Voice of Korea           J   J           u
-7580          0900-1300       KRE Voice of Korea           J   J           u
+7580.2        0700-0900       KRE Voice of Korea           J   J           u
+7580.2        0900-1300       KRE Voice of Korea           J   J           u
 7580          2100-2400       KRE Voice of Korea           J   J           u
 7580          2100-2400       USA Voice of America         M   FE          /TJK
 7580          1400-1500 Mo-Fr USA Trans World Radio        K   FE          /UZB
@@ -3206,8 +3213,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7580          0000-0100       USA Voice of America         M   FE          /PHL-t
 7590          1800-1830 Su    CAN Bible Voice              R   EEu         /UZB
 7590          1830-1900 Su    CAN Bible Voice              UD  EEu         /UZB
-7590          1400-1500       CLA North Korea Reform R.    K   KRE         /UZB
-7590          2000-2100       CLA North Korea Reform R.    K   KRE         /UZB
 7590          0230-0830       USA Radio Farda              FS  IRN         /KWT
 7600          0200-0100       CHN CNR1 Jammer/Firedrake    M   FE 
 7600          1900-1910 Mo,Th POL E11 Polish Spy Numbers   E               p
@@ -3224,11 +3229,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7600.2        2130-2200       TWN Sound of Hope            M   FE 
 7600.2        2200-2300       TWN Sound of Hope            M   FE 
 7600.2        2300-2400       TWN Sound of Hope            M   FE 
-7615          2000-2100       CLA Free North Korea Radio   K   KRE         /UZB
+7610          2000-2100       CLA Free North Korea Radio   K   KRE         /UZB
 7620          1300-1330 Mo    CAN Bible Voice              E   FE          /UZB
 7620          1300-1330 We-Th CAN Bible Voice              J   FE          /UZB
 7620          1300-1330 SaSu  CAN Bible Voice              K   FE          /UZB
 7620          1315-1330 Fr    CAN Bible Voice              K   FE          /UZB
+7620          1400-1500       CLA North Korea Reform R.    K   KRE         /UZB
 7645          0000-0100       TWN Sound of Hope            M   FE 
 7645          0200-1200       TWN Sound of Hope            M   FE 
 7645          1200-1300       TWN Sound of Hope            M   FE 
@@ -3246,6 +3252,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 7650          1500-1530       CLA Voice of Martyrs         M   FE          /UZB
 7650          2100-2130       CLA Voice of Martyrs         M   FE          /UZB
 7685          0000-2400 irr   B   Rádio Cidade Oldies      P   SAm         xx
+7700          0852-1335 20Dec HOL Free Radio Sce Holland   E   Eu          xx
 7730          0000-2400       CHN CNR1 Jammer/Firedrake    M   FE 
 7730          0000-0100       TWN Sound of Hope            M   FE 
 7730          0100-0200       TWN Sound of Hope            M   FE 
@@ -3662,6 +3669,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9050          0700-0710 Mo,Th POL S11a Polish Spy Numbers  R               p
 9079          0700-0710 SaSu  POL E11 Polish Spy Numbers   E               p
 9079          1000-1010 Tu,Fr POL E11 Polish Spy Numbers   E               p
+9090          0100-0300       KOR Arirang Radio            K   FE          /XUU
+9090          0500-0600       KOR Arirang Radio            K   FE          /XUU
 9110          0230-0505       USA NMF Fax Boston MA            ENA         bo
 9110          0745-1040       USA NMF Fax Boston MA            ENA         bo
 9110          1400-1600       USA NMF Fax Boston MA            ENA         bo
@@ -3784,6 +3793,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9280.1        2200-2300       TWN Sound of Hope            M   FE 
 9280.1        2300-2400       TWN Sound of Hope            M   FE 
 9300          2130-1700       CHN CNR1 Jammer/Firedrake    M   FE 
+9300          0852-1335 20Dec HOL Free Radio Sce Holland   E   Eu          xx
 9300          0000-0100       TWN Sound of Hope            M   FE 
 9300          0100-0200       TWN Sound of Hope            M   FE 
 9300          0200-1200       TWN Sound of Hope            M   FE 
@@ -3806,12 +3816,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9320          1600-1700       TWN Sound of Hope            M   FE 
 9320          0500-1530       USA Radio Farda              FS  IRN         /KWT
 9322          0420-0430 Mo-Fr RUS S06 Russian Spy Numbers  R   FE          kh
-9330          1400-1530       CLA CMI Voice of Wilderness  K   KRE         /UZB
 9330          0000-2400       USA WBCQ World's Last Chance E   NAm         q
 9335          1400-1530       CLA CMI Voice of Wilderness  K   KRE         /UZB
 9339          0700-0710 Mo,Th POL S11a Polish Spy Numbers  R               p
+9340          1300-1330 We-Th CAN Bible Voice              J   J           /UZB
 9340          2100-1600       CHN CNR1 Jammer/Firedrake    M   FE 
-9340          1300-1330       CLA Voice of Martyrs         K   KRE         /UZB
 9340          0000-0100       TWN Sound of Hope            M   FE 
 9340          0100-0200       TWN Sound of Hope            M   FE 
 9340          0200-1200       TWN Sound of Hope            M   FE 
@@ -3844,7 +3853,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9380          0000-2400       HOL SunDance Radio           NL  Eu          n
 9380          2100-2400       USA Voice of America         M   FE          /PHL-t
 9385          1200-1230       CLA Voice of Martyrs         K   KRE         /UZB
-9385          1330-1400       CLA Voice of Martyrs         K   KRE         /UZB
 9385          0000-2400       HOL SunDance Radio           NL  Eu          n
 9395          1130-1200       SVK Radio Slovakia Int.      E   ENA         /USA-o
 9395          0000-2400       USA WRMI Radio Miami Int.    E   ENA         o
@@ -3871,6 +3879,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9410          1400-1500       TUR Voice of Turkey          R   RUS         e
 9410          0600-1100 Mo-Fr TWN Fu Hsing Bc.Sta.         M   FE          y
 9410          1300-1500       USA Radio Marti              S   CUB         g
+9410          1830-1900 Sa-Mo XUU Unknown Station          FS  IRN         /F-i
 9415          0800-0900       CHN China Radio Int.         E   FE          x
 9415          0900-1000       CHN China Radio Int.         E   FE          x
 9415          2300-2400       CHN China Radio Int.         VN  SEA         b
@@ -3880,7 +3889,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9420          1600-1805       CHN China National Radio 13  UI  CHN         L
 9420          0115-0145 Tu,Th USA Voice of America         E   FE          /PHL-t
 9420          0600-0630 Tu,Th USA Voice of America         E   FE          /PHL-t
-9425          2000-0400       CLA Iran International TV    FS  IRN         /BUL-s
 9425          1400-1600       KRE Voice of Korea           R   Eu          u
 9425          1600-1700       KRE Voice of Korea           D   Eu          u
 9425          1700-1800       KRE Voice of Korea           R   Eu          u
@@ -3937,9 +3945,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9460          0300-0400       ROU Radio Romania Int.       S   SAm         t
 9460          1500-1600       ROU Radio Romania Int.       D   WEu         t
 9460          1600-1630       ROU Radio Romania Int.       R   EEu         t
-9465          1600-1630 Su    G   BBC                      SO  EAf         /OMA-a
-9465          1630-1830 Su    G   BBC                      SO  EAf         /UAE
-9465          1830-1900 Su    G   BBC                      SO  EAf         /OMA-a
+9465          1700-2000 Sa    G   BBC                      SO  EAf         /OMA-a
 9470          2025-2400       CHN China National Radio 1   M   CHN         b
 9470          0000-0100       CHN China Radio Int.         MO  MNG         x
 9470          0330-0350       CHN Xinjiang RTV             KZ  CHN         uc
@@ -4002,6 +4008,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9520          2150-0600       CHN PBS Nei Menggu           M   CHN         hh
 9520          0600-0630       ROU Radio Romania Int.       F   SEu         g
 9525          1500-1600       CHN China Radio Int.         E   Eu          ka
+9525          2000-0400       CLA Iran International TV    FS  IRN         /BUL-s
 9525          1600-1630       G   BBC                      DR  AFG         /OMA-a
 9525          1630-1700 SaSu  G   BBC                      DR  AFG         /OMA-a
 9525          1630-1700 Mo-Fr G   BBC                      PS  AFG         /OMA-a
@@ -4185,8 +4192,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9635          2130-2200       TWN Sound of Hope            M   FE 
 9635          2200-2300       TWN Sound of Hope            M   FE 
 9635          2300-2400       TWN Sound of Hope            M   FE 
-9635          1030-1530       VTN Voice of Vietnam 1       VN  Oc          s
-9635          2200-1030       VTN Voice of Vietnam 1       VN  Oc          s
+9635          1030-1330       VTN Voice of Vietnam 1       VN  Oc          s
+9635          1330-1700       VTN Voice of Vietnam 1       VN  Oc          s
+9635          2145-1030       VTN Voice of Vietnam 1       VN  Oc          s
 9640          2100-2300       CHN China Radio Int.         S   SEu         ka
 9640          1530-1600       KOR KBS World Radio          VN  SEA         k
 9640          1600-1700       KOR KBS World Radio          E   SEA         k
@@ -4198,6 +4206,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9645          1300-1400       KOR KBS World Radio          R   Sib         k
 9650          1300-1400 Su    F   Radio France Int.        VN  SEA         /TWN-p
 9650          1500-1530 Su-Th G   BBC                      A   ME          /OMA-a
+9650          1620-1650       IRN IRIB Voice of I.R.Iran   BE  SAs         s
 9650          0700-0900       KRE Voice of Korea           J   J           u
 9650          0900-1300       KRE Voice of Korea           J   J           u
 9650          2100-2400       KRE Voice of Korea           J   J           u
@@ -4232,8 +4241,13 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9670          1230-1300       CLA Radio Dáp Lòi Sông Núi   VN  SEA         /TWN-p
 9670          0000-2400       D   Channel 292              D,E Eu          r
 9670          1000-1100 Su    D   Radio DARC               D   Eu          r
+9670          1000-1100       D   Radio Power Decade       E   Eu          /G-w
+9670          1600-1700       D   RuquiRadio AM            E   Eu          /G-w
+9670          0800-0900 26Dec D   SM Radio Dessau          D   Eu          /G-w
 9670          1500-1600 Sa    F   Mystery for Joy          E   Eu          /D-r
 9670          1600-1700 Sa    F   Mystery for Joy          F   Eu          /D-r
+9670          1400-1500 26Dec S   SDXF                     E   Eu          /G-w
+9670          1600-1700 25Dec USA Texas Radio Shortwave    E   Eu          /G-w
 9675          0600-0900 We-Mo CHN China National Radio 1   M   CHN         b
 9675          0900-1000       CHN China National Radio 1   M   CHN         b
 9675          2300-0600       CHN China National Radio 1   M   CHN         b
@@ -4378,6 +4392,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9750          0950-1605       CHN PBS Nei Menggu           MO  CHN         hh
 9750          2150-0600       CHN PBS Nei Menggu           MO  CHN         hh
 9750          0500-0600       F   Radio France Int.        F   CAf         i
+9750          1650-1820       IRN IRIB Voice of I.R.Iran   TU  ME          s
 9750          1000-1350       J   NHK Radio Japan          J   FE          y
 9750          1400-1420       J   NHK Radio Japan          M   FE          y
 9750          1730-1800       S   IBRA Radio               SLT EAf         /UAE
@@ -4413,7 +4428,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9780          0600-0900 We-Mo CHN PBS Qinghai              M   CHN         xg
 9780          0900-1600       CHN PBS Qinghai              M   CHN         xg
 9780          2200-0600       CHN PBS Qinghai              M   CHN         xg
-9780          1730-1830       CLA Radio Payam              FS  IRN         /G-w
+9780          1700-1900       CLA Radio Payam              FS  IRN         /G-w
 9780          1630-1700       ROU Radio Romania Int.       A   ME          t
 9785          0600-0800 Th-Tu CHN China National Radio 8   K   CHN         B
 9785          0800-0900 Th-Tu CHN China National Radio 8   M   CHN         B
@@ -4530,7 +4545,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9850          2200-2300       TWN Sound of Hope            M   FE 
 9850          2300-2400       TWN Sound of Hope            M   FE 
 9855          1200-1400       CHN China Radio Int.         M   SEA         b
-9855          1920-2020       IRN IRIB Voice of I.R.Iran   E   SAf         s
 9860          0900-1000       ALS KNLS New Life Station    R   FE          ap
 9860          1100-1805       CHN China National Radio 1   M   CHN         b
 9860          0000-0100       CHN China Radio Int.         HK  PHL         j
@@ -4549,6 +4563,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9870          1230-1330       IND AIR Akashvani Ext.Sce    BC  PAK         d
 9870          1330-1500       IND AIR Akashvani Ext.Sce    DR  AFG         b
 9870          1400-1415 irr   IND AIR Akashvani Ext.Sce    E   AFG         b
+9870          1820-1920       IRN IRIB Voice of I.R.Iran   HA  WAf         s
 9870          1600-1800       J   NHK Radio Japan          J   SAs         y
 9870          0700-0800       KOR KBS World Radio          K   Eu          /G-w
 9870          0630-0700 alt   ROU Radio Romania Int.       E   WEu         t
@@ -4582,6 +4597,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9885          1100-1200       TWN Radio Taiwan Int.        M   FE          s
 9885          1200-1300       TWN Radio Taiwan Int.        M   FE          s
 9885          2000-2100       USA Adventist World Radio    K   FE          /GUM-a
+9887          2300-2330       CLA Voice of Tibet           TB  FE          /UZB
 9890          0100-0200       CHN China National Radio 13  UI  CHN         b
 9890          1000-1100       CHN China National Radio 13  UI  CHN         b
 9890          1100-1400       CHN China National Radio 13  UI  CHN         b
@@ -4592,12 +4608,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9890          1500-1600       KRE Voice of Korea           A   ME          u
 9890          1600-1700       KRE Voice of Korea           E   ME          u
 9890          1700-1800       KRE Voice of Korea           A   ME          u
-9893          2306-2330       CLA Voice of Tibet           TB  FE          /UZB
+9892          2300-2330       CLA Voice of Tibet           TB  FE          /UZB
 9893          2340-2400       CLA Voice of Tibet           TB  FE          /UZB
 9898          1309-1330       CLA Voice of Tibet           TB  FE          /UZB
 9900          1200-1300       CHN CNR1 Jammer/Firedrake    M   FE 
 9900          1300-1400       CHN CNR1 Jammer/Firedrake    M   FE 
-9900          2200-2400       CHN CNR1 Jammer/Firedrake    M   CHN         d
+9900          2200-0030       CHN CNR1 Jammer/Firedrake    M   CHN         d
 9900          1300-1330       GUM Living Water Ministry    K   FE          /TWN
 9900          1500-1600       GUM Living Water Ministry    K   FE          /TWN
 9900          0925-0955 Su    NOR R.Northern Europe Int.   E,J J           /TWN-p
@@ -4618,7 +4634,18 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9920          1230-1300 2467  PHL FEBC Manila              HRE SEA         i
 9920          1300-1330       PHL FEBC Manila              KOH SEA         i
 9920          1730-2030       PHL Radyo Pilipinas          TAG ME          t
-9930          1330-1400       CLA Voice of Martyrs         K   KRE         /UZB
+9920          0000-0100       TWN Sound of Hope            M   FE 
+9920          0100-0200       TWN Sound of Hope            M   FE 
+9920          0200-1200       TWN Sound of Hope            M   FE 
+9920          1200-1300       TWN Sound of Hope            M   FE 
+9920          1300-1400       TWN Sound of Hope            M   FE 
+9920          1400-1500       TWN Sound of Hope            M   FE 
+9920          1500-1600       TWN Sound of Hope            M   FE 
+9920          1600-1700       TWN Sound of Hope            M   FE 
+9920          2100-2130       TWN Sound of Hope            M   FE 
+9920          2130-2200       TWN Sound of Hope            M   FE 
+9920          2200-2300       TWN Sound of Hope            M   FE 
+9920          2300-2400       TWN Sound of Hope            M   FE 
 9930          0510-0605 Sa    USA Hope Radio 3             E   FE          /PLW
 9930          0955-1305 Mo-Fr USA Hope Radio 3             E   FE          /PLW
 9930          1000-1030 Th    USA Hope Radio 3             J   FE          /PLW
@@ -4627,7 +4654,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9930          1145-1200 Mo-Fr USA Hope Radio 3             M   FE          /PLW
 9930          1200-1230 Tu    USA Hope Radio 3             M   FE          /PLW
 9930          1215-1230 Mo    USA Hope Radio 3             M   FE          /PLW
-9930          1400-0130       USA WTWW Lebanon, TN         E   NAm         L
+9930          1300-0130       USA WTWW Lebanon, TN         E   NAm         L
 9940          1430-1500       CHN CNR1 Jammer/Firedrake    M   FE 
 9940          1430-1500       HKG FEBC Radio Liangyou      UI  FE          /PHL-b
 9950          1400-1500       CHN CNR1 Jammer/Firedrake    M   FE 
@@ -4642,13 +4669,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 9955          0330-0400       SVK Radio Slovakia Int.      S   LAm         /USA-o
 9955          1200-1600       USA WRMI Radio Miami Int.    E   LAm         o
 9955          2200-0300       USA WRMI Radio Miami Int.    E   LAm         o
-9960          1300-1400       CLA Free North Korea Radio   K   KRE         /UZB
 9960          2000-0158       VUT Radio Vanuatu            BSL VUT
 9963          0000-2400       ISR 4XZ Israeli Navy Haifa   -CW    
 9965          0807-0835 Th    USA Hope Radio 5             E   FE          /PLW
+9965          0807-0845 Tu    USA Hope Radio 5             E   FE          /PLW
 9965          0807-0850 We    USA Hope Radio 5             E   FE          /PLW
 9965          0807-0905 Mo,Fr USA Hope Radio 5             E   FE          /PLW
-9965          0807-0950 Tu    USA Hope Radio 5             E   FE          /PLW
 9965          0810-1150 Su    USA Hope Radio 5             E   FE          /PLW
 9965          0830-0845 Fr    USA Hope Radio 5             M   FE          /PLW
 9965          0845-0945 Tu    USA Hope Radio 5             J   FE          /PLW
@@ -4994,6 +5020,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11500         2300-2400       TWN Sound of Hope            M   FE 
 11508         0740-0750 Su    RUS V07 Russian Spy Numbers  S   FE          kh
 11520         2000-1600       CHN CNR1 Jammer/Firedrake    M   CHN
+11520         1300-1400       CLA Free North Korea Radio   K   KRE         /UZB
 11520         0000-0100       TWN Sound of Hope            M   FE 
 11520         0100-0200       TWN Sound of Hope            M   FE 
 11520         0200-1200       TWN Sound of Hope            M   FE 
@@ -5038,6 +5065,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11560         0500-1100       USA Voice of America         K   FE          /PHL-t
 11570         1200-1300       CHN CNR1 Jammer/Firedrake    M   FE 
 11570         1400-1500       CHN CNR1 Jammer/Firedrake    M   FE 
+11570         2000-2100       CLA North Korea Reform R.    K   KRE         /UZB
 11570         1200-1300       USA Voice of America         M   FE          /TJK
 11570         1400-1500       USA Voice of America         TB  FE          /TJK
 11575         1400-2000       USA Radio Farda              FS  IRN         /KWT
@@ -5081,6 +5109,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11610         0000-0600       CHN CNR 2 China Business R.  M   CHN         B
 11610         0600-0900 Th-Tu CHN CNR 2 China Business R.  M   CHN         B
 11610         0900-1100       CHN CNR 2 China Business R.  M   CHN         B
+11610         1730-1750 Mo-Fr G   BBC                      AH  EAf         w
+11610         1750-1810 Mo-Fr G   BBC                      OO  EAf         w
+11610         1810-1830 Mo-Fr G   BBC                      TIG EAf         w
+11610         1830-1850 Mo-Fr G   BBC                      AH  EAf         w
+11610         1850-1910 Mo-Fr G   BBC                      OO  EAf         w
+11610         1910-1930 Mo-Fr G   BBC                      TIG EAf         w
 11610         1500-1520       J   NHK Radio Japan          BE  SAs         y
 11610         1530-1550       J   NHK Radio Japan          HI  SAs         y
 11610         2100-2200       MDG MWV The Light of Life    M   WEu         m
@@ -5198,7 +5232,10 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11710         0100-0230       CHN CNR1 Jammer/Firedrake    M   FE 
 11710         0100-0230       IND AIR Akashvani Ext.Sce    TB  Tib         d
 11710         0200-0215 irr   IND AIR Akashvani Ext.Sce    E   Tib         d
+11710         1220-1320       IRN IRIB Voice of I.R.Iran   PS  CAs         s
+11710         1320-1420       IRN IRIB Voice of I.R.Iran   KU  ME          s
 11710         1420-1520       IRN IRIB Voice of I.R.Iran   BE  SAs         s
+11710         1520-1620       IRN IRIB Voice of I.R.Iran   E   SAs         s
 11710         1300-1400       KRE Voice of Korea           E   NAm         u
 11710         1400-1500       KRE Voice of Korea           F   NAm         u
 11710         1500-1600       KRE Voice of Korea           E   NAm         u
@@ -5223,10 +5260,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11720         2330-0600       CHN China National Radio 1   M   CHN         s
 11720         1200-1300       CHN China Radio Int.         VN  SEA         a
 11720         1900-2200 1.Sa  FIN Scandinavian Weekend R.  FI  Eu          v
-11720         1330-1700       VTN Voice of Vietnam 3       VN  Oc          s
-11720         2145-1030       VTN Voice of Vietnam 4       VN  Oc          s
-11720         1030-1330       VTN Voice of Vietnam 5       VN  SEA         s
-11725         0659-1058       NZL RNZ Pacific              E   Oc          r
+11720         1030-1330       VTN Voice of Vietnam 1       VN  SEA         x
+11720         1330-1700       VTN Voice of Vietnam 1       VN  Oc          s
+11720         2145-1030       VTN Voice of Vietnam 1       VN  Oc          s
 11725         1759-1858       NZL RNZ Pacific              E   Oc          r
 11730         0230-0330       CHN China Radio Int.         NE  FE          k
 11730         1100-1200       CHN CNR1 Jammer/Firedrake    M   FE 
@@ -5240,7 +5276,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11740         0200-0230       CHN China Radio Int.         PS  CAs         x
 11740         1000-1605       CHN CNR 2 China Business R.  M   CHN         L
 11740         2055-0100       CHN CNR 2 China Business R.  M   CHN         L
-11740         1920-2020       IRN IRIB Voice of I.R.Iran   E   SAf         s
 11740         0115-0145 Tu,Th USA Voice of America         E   FE          /PHL-t
 11740         0600-0630 Tu,Th USA Voice of America         E   FE          /PHL-t
 11750.3       0000-2400       B   Rádio Voz Missionária    P   B           fp
@@ -5320,6 +5355,8 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11780         1020-1025 Mo-Fr B   Rádio Nacional Amazônia  E   B           b
 11780         1025-1030 Mo-Fr B   Rádio Nacional Amazônia  S   B           b
 11780         0000-0100       CHN China Radio Int.         M   FE          j
+11780         0550-0820       IRN IRIB Voice of I.R.Iran   DR  CAs         s
+11780         0920-1250       IRN IRIB Voice of I.R.Iran   DR  CAs         s
 11785         1100-1200       CHN China Radio Int.         VN  SEA         a
 11785         1400-1500       CHN China Radio Int.         M   Eu          ka
 11790         0000-0100       CHN China Radio Int.         E   SEA         x
@@ -5431,20 +5468,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11880         2030-2100       CUB Radio Habana Cuba        P   CAm
 11880         2100-2200       CUB Radio Habana Cuba        E   CAm
 11880         2200-2300       CUB Radio Habana Cuba        S   CAm
-11880         1920-2020       IRN IRIB Voice of I.R.Iran   E   SAf         s
 11885         1000-1200       CHN CNR1 Jammer/Firedrake    M   FE          f
 11885         0300-0800       CHN Xinjiang RTV             UI  CHN         uc
 11885         0800-1100 We-Mo CHN Xinjiang RTV             UI  CHN         uc
 11885         1100-1200       CHN Xinjiang RTV             UI  CHN         uc
-11885         0100-0400       MLA RTM Sabah V FM           M   MLA         ka
-11885         0400-0700       MLA RTM Sabah V FM           E   MLA         ka
-11885         0700-1100       MLA RTM Sabah V FM           BAJ MLA         ka
-11885         1100-1300       MLA RTM Sabah V FM           LB  MLA         ka
-11885         1300-1700       MLA RTM Sabah V FM           DU  MLA         ka
-11885         1700-1900       MLA RTM Sabah V FM           E   MLA         ka
-11885         1900-2000       MLA RTM Sabah V FM           LB  MLA         ka
-11885         2000-2030       MLA RTM Sabah V FM           BAJ MLA         ka
-11885         2030-0100       MLA RTM Sabah V FM           KAD MLA         ka
+11885         0000-1200       MLA RTM Sabah V FM               MLA         ka
 11885         1000-1100       TWN Radio Taiwan Int.        M   FE          p
 11885         1100-1200       TWN Radio Taiwan Int.        M   FE          p
 11885         1600-1630       VTN Voice of Vietnam         E   Eu          s
@@ -5490,6 +5518,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11920         1430-1450       J   NHK Radio Japan          BR  SEA         y
 11920         1900-2050       J   NHK Radio Japan          J   SAf         y
 11925         0600-0700       CHN China Radio Int.         E   PHL         n
+11925         0930-1000 irr   F   TDF DIGITAL              F   Eu          i
 11925         1130-1145 Su    USA Trans World Radio        E   FE          /TJK
 11925         1145-1245 Su    USA Trans World Radio        M   FE          /TJK
 11925         1230-1245 Mo-Fr USA Trans World Radio        M   FE          /TJK
@@ -5590,6 +5619,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 11995         1600-1630       G   BBC                      DR  AFG         /OMA-a
 11995         1630-1700 SaSu  G   BBC                      DR  AFG         /OMA-a
 11995         1630-1700 Mo-Fr G   BBC                      PS  AFG         /OMA-a
+12000         1300-1330       USA Trans World Radio        M   FE          /UZB
 12005         0630-1230       USA Radio Farda              FS  IRN         /KWT
 12010         0000-0100       CHN China National Radio 6   AM  TWN         n
 12010         0100-0200       CHN China National Radio 6   AM  TWN         n
@@ -5645,13 +5675,14 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 12045         1300-1330       CLA Nippon no Kaze           K   KRE         /UZB
 12050         0000-2400       HOL SunDance Radio           NL  Eu          n
 12050         1800-1900       TCD Radio Ndarason Int.      KNU WAf         /G-w
+12055         0000-2400       HOL SunDance Radio           NL  Eu          n
 12055         0015-0045       PHL FEBC Manila              LAH SEA         b
 12055         0045-0100       PHL FEBC Manila              WA  SEA         b
 12055         2300-2330 Mo-Fr PHL FEBC Manila              SHA SEA         b
 12055         2330-2345       PHL FEBC Manila              PAL SEA         b
 12055         2345-0015       PHL FEBC Manila              TL  SEA         b
 12065         1000-1030       CHN CNR1 Jammer/Firedrake    M   FE          a
-12065         1200-2100 SaSu  G   BBC                      SO  EAf         /OMA-a
+12065         1330-1630 Su    G   BBC                      SO  EAf         /OMA-a
 12065         0900-1000       TWN Radio Taiwan Int.        AM  INS         p
 12065         1000-1030       TWN Radio Taiwan Int.        CA  INS         p
 12065         1030-1100       TWN Radio Taiwan Int.        HK  INS         p
@@ -5668,7 +5699,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 12080         0600-0900 Th-Tu CHN CNR 2 China Business R.  M   CHN         as
 12080         0900-1000       CHN CNR 2 China Business R.  M   CHN         as
 12080         1100-1200       USA Voice of America         M   FE          /PHL-t
-12085         0800-1700 Th-Sa HOL Radio Delta Int.         NL  Eu          e
+12085         0852-1335 20Dec HOL Free Radio Sce Holland   E   Eu          xx
 12095         0300-0330       G   BBC                      PS  AFG         /OMA-a
 12095         0330-0400       G   BBC                      DR  AFG         /OMA-a
 12095         0400-0430 Mo-Fr G   BBC                      SO  EAf         /OMA-a
@@ -6344,6 +6375,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 13690         0900-1100       CHN CNR1 Jammer/Firedrake    M   FE 
 13690         0500-0600 Sa    G   BBC                      KNK EAf         /CVA
 13690         0529-0600 Su    G   BBC                      KNK EAf         /CVA
+13690         0659-1058       NZL RNZ Pacific              E   Oc          r
 13690         1859-1958       NZL RNZ Pacific              E   Oc          r
 13700         0200-0600       CHN China National Radio 13  UI  CHN         L
 13700         0600-0800 We-Mo CHN China National Radio 13  UI  CHN         L
@@ -6630,7 +6662,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 14635         2200-2300       TWN Sound of Hope            M   FE 
 14635         2300-2400       TWN Sound of Hope            M   FE 
 14636         0220-0230 Su    RUS V07 Russian Spy Numbers  S   FE          kh
-14638         0000-2400       ISR 4XZ Israeli Navy Haifa   -CW    
 14666         0715-0725 Tu,Fr POL E11 Polish Spy Numbers   E               p
 14690         2200-1500       CHN CNR1 Jammer/Firedrake    M   FE 
 14690         0000-0100       TWN Sound of Hope            M   FE 
@@ -6752,6 +6783,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15110         0000-2400       HOL SunDance Radio           NL  Eu          n
 15120         0300-0400       CHN China Radio Int.         E   Sib         b
 15120         0400-0500       CHN China Radio Int.         E   Sib         b
+15120         0550-0650       IRN IRIB Voice of I.R.Iran   HA  WAf         s
 15120         0730-0800       ROU Radio Romania Int.       A   NAf         g
 15120         1300-1330       ROU Radio Romania Int.       A   NAf         g
 15125         0000-0100       CHN China Radio Int.         E   SEA         b
@@ -6768,8 +6800,10 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15135         0830-0930       CHN China Radio Int.         IN  INS         k
 15135         0930-1030       CHN China Radio Int.         ML  INS         k
 15135         1030-1130       CHN China Radio Int.         IN  INS         k
+15135         0600-0830       IRN IRIB Voice of I.R.Iran   A   ME          s
 15135         1430-1730       IRN IRIB Voice of I.R.Iran   A   ME          s
 15140         0700-1900       ALG Ifrikya FM               A   WAf         o
+15140         0800-0810       ALG Ifrikya FM               F   WAf         o
 15140         0000-0100       CUB Radio Habana Cuba        E   NAm         b
 15140         0100-0200       CUB Radio Habana Cuba        CR  NAm         b
 15140         0200-0300       CUB Radio Habana Cuba        P   NAm         b
@@ -6831,6 +6865,9 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15225         0230-0530       USA Radio Azadi              PS  AFG         /THA-u
 15235         0600-0630       TUR Voice of Turkey          HA  Af          e
 15235         0630-0700       TUR Voice of Turkey          SWA Af          e
+15240         0420-0550       IRN IRIB Voice of I.R.Iran   TU  ME          s
+15240         0930-1130       IRN IRIB Voice of I.R.Iran   A   ME          s
+15240         1130-1430       IRN IRIB Voice of I.R.Iran   A   ME          s
 15245.2       0700-0900       KRE Voice of Korea           R   Eu          u
 15250         0900-1100       CHN China Radio Int.         M   PHL         k
 15250         0400-0500       ROU Radio Romania DIGITAL    E   SAs         t
@@ -6840,6 +6877,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15260         0155-0210 irr   IND AIR Akashvani Ext.Sce    E   SEA         b
 15260         1000-1100 Su    ROU Radio Romania Int.       RO  SEu         g
 15260         1700-1800       S   IBRA Radio Sama          A   ME          /G-w
+15260         1430-1500       XUU Unknown Station          FS  IRN         /F-i
 15265         1330-1400       USA Adventist World Radio    KBO SAs         /GUM-a
 15270         0200-0600       CHN CNR 2 China Business R.  M   CHN         B
 15270         0600-0900 Th-Tu CHN CNR 2 China Business R.  M   CHN         B
@@ -6864,7 +6902,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15280         2200-2300       TWN Sound of Hope            M   FE 
 15280         2300-2400       TWN Sound of Hope            M   FE 
 15290         0000-1200       CHN CNR1 DIGITAL             M   CHN         b
-15295         0000-2400       MLA RTM Nasional FM          ML  MLA         ka
+15295         0000-1200       MLA RTM Nasional FM          ML  MLA         ka
 15295         0000-0100       TWN Sound of Hope            M   FE 
 15295         0100-0200       TWN Sound of Hope            M   FE 
 15295         0200-1200       TWN Sound of Hope            M   FE 
@@ -6895,6 +6933,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15310         0830-0930       G   BBC                      DR  AFG         /OMA-a
 15310         0930-1000       G   BBC                      PS  AFG         /OMA-a
 15320         0400-0430       CHN China National Radio 1   M   CHN         u
+15320         0450-0550       IRN IRIB Voice of I.R.Iran   SWA EAf         s
+15320         0830-1020       IRN IRIB Voice of I.R.Iran   A   ME          s
+15320         1020-1150       IRN IRIB Voice of I.R.Iran   HA  WAf         s
+15320         1150-1220       IRN IRIB Voice of I.R.Iran   HB  ME          s
+15320         1920-2020       IRN IRIB Voice of I.R.Iran   E   SAf         s
 15320         0730-0800       ROU Radio Romania Int.       A   NAf         g
 15320         0400-0430       TWN Radio Taiwan Int.        CA  SEA         p
 15320         0430-0500       TWN Radio Taiwan Int.        HK  SEA         p
@@ -6996,6 +7039,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15410         1200-1300       TWN Sound of Hope            M   FE 
 15410         1300-1400       TWN Sound of Hope            M   FE 
 15410         2300-2400       TWN Sound of Hope            M   FE 
+15410         1630-1700 Sa-Tu XUU Unknown Station          FS  IRN         /F-i
 15420         1400-1500 Mo-Fr G   BBC                      SO  EAf         /MDG
 15420         1700-1800 Mo-Fr G   BBC                      E   CAf         w
 15420         1800-1900 Mo-Fr G   BBC                      E   CAf         /ASC
@@ -7044,6 +7088,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15465         0600-0700       CHN China Radio Int.         E   SAs         ka
 15465         0700-0900       CHN China Radio Int.         E   SAs         ka
 15465         0830-0900       CHN China Radio Int.DIGITAL  M   Oc          k
+15465         0000-0200       CHN CNR1 Jammer/Firedrake    M   FE 
 15465         0000-0200       USA Voice of America         M   FE          /PHL-t
 15470         1700-1730       F   Radio France Int.        MAN WAf         i
 15470         1730-1800       F   Radio France Int.        FU  WAf         i
@@ -7202,10 +7247,12 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15710         0600-0900 Th-Tu CHN China National Radio 6   HK  TWN         B
 15710         1600-1630 Sa    CLA Hope of Israel           E   EAf         /F-i
 15710         1400-1500       USA Adventist World Radio    M   FE          /GUM-a
+15710         1530-1600       XUU Unknown Station          FS  IRN         /F-i
 15720         0700-0730       CHN China Radio Int.DIGITAL  M   Oc          k
 15720         0730-0800       CHN China Radio Int.DIGITAL  M   Oc          k
 15720         0559-0658       NZL RNZ Pacific              E   Oc          r
 15720         1959-2058       NZL RNZ Pacific              E   Oc          r
+15720         2059-0658       NZL RNZ Pacific              E   Oc          r
 15720         0745-0755 We    POL E11 Polish Spy Numbers   E               p
 15720         1020-1030 Fr    POL E11 Polish Spy Numbers   E               p
 15720         1600-1630       S   IBRA Radio               AFA EAf         /G-w
@@ -7231,7 +7278,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 15740         2130-2200       TWN Sound of Hope            M   FE 
 15740         2200-2300       TWN Sound of Hope            M   FE 
 15740         2300-2400       TWN Sound of Hope            M   FE 
-15745         0400-1900       CLA Iran International TV    FS  IRN         /BUL-s
 15745         0000-2400       HOL SunDance Radio           NL  Eu          n
 15760         2100-1700       CHN CNR1 DIGITAL             M   CHN         qq
 15760         0000-2400       CHN CNR1 Jammer/Firedrake    M   FE 
@@ -7640,9 +7686,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 17530         0500-0600       TUR Voice of Turkey          ML  SEA         e
 17530         2300-2400       USA Adventist World Radio    M   FE          /GUM-a
 17530         0600-1100       USA Voice of America         K   FE          /PHL-t
-17535         1600-1800 Su    G   BBC                      HA  WAf         /ASC
-17535         1800-1830 Su    G   BBC                      HA  WAf         /UAE
-17535         1830-1900 Su    G   BBC                      HA  WAf         /ASC
 17540         0300-0400       CHN China Radio Int.         M   SAs         b
 17540         0400-0500       CHN China Radio Int.         HK  SAs         ka
 17540         0500-0600       CHN China Radio Int.         E   SAs         ka
@@ -7667,8 +7710,11 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 17580         0900-1000       CHN China National Radio 1   M   CHN         L
 17590         0800-0830       CHN China Radio Int.DIGITAL  M   Oc          k
 17590         0830-0900       CHN China Radio Int.DIGITAL  M   Oc          k
+17590         0000-0200       CHN CNR1 Jammer/Firedrake    M   FE 
 17590         0000-0200       USA Voice of America         M   FE          /PHL-t
 17600         0700-0200       ALG Ifrikya FM               A   CAf         b
+17600         0800-0810       ALG Ifrikya FM               A   CAf         b
+17600         1200-1203       ALG Ifrikya FM               E   CAf         b
 17605         0100-0130       CHN China Radio Int.DIGITAL  M   Oc          k
 17605         0100-0700       CHN CNR1 DIGITAL             M   CHN         b
 17605         0130-0200       CHN China Radio Int.DIGITAL  M   Oc          k
@@ -7711,7 +7757,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 17670         0900-1000       CHN China Radio Int.         M   Oc          k
 17670         1000-1100       CHN China Radio Int.         CA  Oc          k
 17670         1200-1300       CHN China Radio Int.         M   Eu          ka
-17675         2059-0558       NZL RNZ Pacific              E   Oc          r
 17680         0200-1000       CHN China National Radio 13  UI  CHN         b
 17680         0930-1030       CHN China Radio Int.         ML  INS         k
 17680         1030-1130       CHN China Radio Int.         KH  SEA         k
@@ -7782,7 +7827,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 17740         0500-0600       CHN China Radio Int.         VN  SEA         x
 17740         0600-0700       CHN China Radio Int.         M   SEA         x
 17740         0700-0800       CHN China Radio Int.         M   SEA         x
-17745         1430-1730 Sa    G   BBC                      SO  EAf         w
 17750         0700-0800       CHN China Radio Int.         AM  SEA         x
 17750         0900-1000       CHN China Radio Int.         E   SAs         ka
 17750         1000-1100       CHN China Radio Int.         E   SAs         ka
@@ -7881,8 +7925,6 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 17860         0200-0300       CHN China Radio Int.DIGITAL  M   Oc          k
 17860         1600-1700       F   Radio France Int.        HA  WAf         i
 17860         0200-0400       J   NHK Radio Japan          J   SAm         y
-17860         1430-1500       CLA R.Podcast Independent    FS  IRN         /F-i
-17865         0830-0900       S   IBRA Radio               DR  AFG         /UAE
 17865         0900-1030       S   IBRA Radio               DR  AFG         /UAE
 17870         0600-0800       CHN CNR1 DIGITAL             M   CHN         k
 17870         0400-0500 Tu,Th USA Voice of America         E   FE          /THA-u
@@ -8187,6 +8229,7 @@ kHz           Time(UTC) Days  ITU Station                Lang. Target   Remarks
 23353         0735-0745 We,Fr POL S11a Polish Spy Numbers  R               p
 25000         0000-2400       FIN MIKES Espoo (1 W)        -TS FIN         o
 25000         0000-2400       USA WWV Colorado (m.ann.)    -TS USA         fg
+25780         0000-2400       HOL SunDance Radio           NL  Eu          n
 25800         0000-2400       DNK World Music Radio        E   Eu          a
 26151         0000-2400       CHN XSV Tianjin Radio        M   FE          tj
 26163         0000-2400       GRC SVO Olimpia Radio        -TY SEu         o
